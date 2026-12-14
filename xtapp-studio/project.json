@@ -1,0 +1,363 @@
+{
+  "format": "xtapp-studio-project-archive",
+  "version": 1,
+  "project": {
+    "sourceProjectId": "a09188a3-515b-4f10-a626-df153be56f7b",
+    "name": "高考俄语单词",
+    "device": "x4_pro",
+    "manifest": {
+      "api": "2.3",
+      "app_icon_l": "app_icon_l",
+      "app_icon_s": "app_icon_s",
+      "app_id": "ru-vocab-7c31a5e0",
+      "author": "Mark",
+      "data_files": [
+        {
+          "format": "json",
+          "max_bytes": 10975,
+          "name": "ctx_index.json"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 53847,
+          "name": "word_forms.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 86143,
+          "name": "words_qinianji.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 115368,
+          "name": "contexts_qinianji.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 80837,
+          "name": "words_banianji.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 83273,
+          "name": "contexts_banianji.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 32073,
+          "name": "words_jiunianji.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 41932,
+          "name": "contexts_jiunianji.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 41163,
+          "name": "words_bixiu1.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 49632,
+          "name": "contexts_bixiu1.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 47073,
+          "name": "words_bixiu2.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 58017,
+          "name": "contexts_bixiu2.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 49112,
+          "name": "words_bixiu3.tsv"
+        },
+        {
+          "format": "tsv",
+          "max_bytes": 62737,
+          "name": "contexts_bixiu3.tsv"
+        }
+      ],
+      "description": "高考俄语单词 · 纯本地离线背诵，不联网、不收集个人信息。1464 词 + 1409 条例句，七年级到必修三共 6 册；点按翻面（可设先看中文），忘了/模糊/认识三档判定 + 难度系数与间隔重复，错词当组回炉、生词本、混词复习、每日目标与连续天数，内置可搜索的单词本。",
+      "display": {
+        "orientation": "portrait"
+      },
+      "display_name": "高考俄语单词",
+      "display_names": {
+        "en": "Gaokao Russian Vocabulary",
+        "zh": "高考俄语单词"
+      },
+      "entry": "index.lua",
+      "preload_assets": [
+        "app_icon_l"
+      ],
+      "version": "1.0.15"
+    },
+    "assetRefs": {
+      "app_icon_l": {
+        "bpp": 1,
+        "contentHash": "9e9393d7a6f820db5ac4db295f39f372b95e8d671058b3620c0d10a994bb7767",
+        "height": 150,
+        "key": "app_icon_l",
+        "origin": "uploaded",
+        "originalFileName": "app_icon_l.png",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": false,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "device",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "threshold",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "matteMode": "rectangle",
+          "rotation": 0,
+          "scaleH": 150,
+          "scaleW": 200,
+          "threshold": 128
+        },
+        "rawMime": "image/png",
+        "updatedAt": 1795159208041,
+        "width": 200
+      },
+      "app_icon_s": {
+        "bpp": 1,
+        "contentHash": "127cb7bcd7ed1d60cc85fff6966c2d35bd235382b07c2da721dd02f31abdc02c",
+        "height": 88,
+        "key": "app_icon_s",
+        "origin": "codex-worktree",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": false,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "matteMode": "rectangle",
+          "rotation": 0,
+          "scaleH": 88,
+          "scaleW": 88,
+          "threshold": 128
+        },
+        "sourceConvert": 2,
+        "sourceHash": "abe83a3611c3e714361de5f4110e25dc4d9280c26b0878451b77dee56925c514",
+        "updatedAt": 1794831330759,
+        "width": 88
+      },
+      "feedback_qr": {
+        "bpp": 1,
+        "contentHash": "c93a3761c4917aebc4ebd174d5471e4cf78770707f89bf19dc11c4b75f382a7e",
+        "height": 327,
+        "key": "feedback_qr",
+        "origin": "codex-worktree",
+        "process": {
+          "backgroundRemoval": {
+            "enabled": false,
+            "seedX": null,
+            "seedY": null,
+            "seeds": [],
+            "tolerance": 32
+          },
+          "brightness": 0,
+          "bwEnabled": true,
+          "contrast": 0,
+          "crop": {
+            "aspect": "source",
+            "offsetX": 0,
+            "offsetY": 0,
+            "zoom": 1
+          },
+          "ditherAlgorithm": "floyd-steinberg",
+          "ditherStrength": 0.65,
+          "flipX": false,
+          "flipY": false,
+          "gamma": 1,
+          "matteMode": "rectangle",
+          "rotation": 0,
+          "scaleH": 327,
+          "scaleW": 337,
+          "threshold": 128
+        },
+        "sourceConvert": 2,
+        "sourceHash": "87ae3278b419e7ba13e7e9704f06cd5cffbb8335460a9ac5ef9faa9177218240",
+        "updatedAt": 1794837999610,
+        "width": 337
+      }
+    },
+    "folders": [],
+    "presentation": {
+      "storeCover": null
+    }
+  },
+  "sourceFiles": [
+    "data/contexts_banianji.tsv",
+    "data/contexts_bixiu1.tsv",
+    "data/contexts_bixiu2.tsv",
+    "data/contexts_bixiu3.tsv",
+    "data/contexts_jiunianji.tsv",
+    "data/contexts_qinianji.tsv",
+    "data/ctx_index.json",
+    "data/word_forms.tsv",
+    "data/words_banianji.tsv",
+    "data/words_bixiu1.tsv",
+    "data/words_bixiu2.tsv",
+    "data/words_bixiu3.tsv",
+    "data/words_jiunianji.tsv",
+    "data/words_qinianji.tsv",
+    "index.lua",
+    "manifest.json"
+  ],
+  "assets": [
+    {
+      "key": "app_icon_l",
+      "width": 200,
+      "height": 150,
+      "bpp": 1,
+      "contentHash": "9e9393d7a6f820db5ac4db295f39f372b95e8d671058b3620c0d10a994bb7767",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": false,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "device",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "threshold",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "matteMode": "rectangle",
+        "rotation": 0,
+        "scaleH": 150,
+        "scaleW": 200,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/app_icon_l.xic",
+      "rawPath": "assets/raw/app_icon_l.png",
+      "rawType": "image/png",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "app_icon_s",
+      "width": 88,
+      "height": 88,
+      "bpp": 1,
+      "contentHash": "127cb7bcd7ed1d60cc85fff6966c2d35bd235382b07c2da721dd02f31abdc02c",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": false,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "matteMode": "rectangle",
+        "rotation": 0,
+        "scaleH": 88,
+        "scaleW": 88,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/app_icon_s.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    },
+    {
+      "key": "feedback_qr",
+      "width": 337,
+      "height": 327,
+      "bpp": 1,
+      "contentHash": "c93a3761c4917aebc4ebd174d5471e4cf78770707f89bf19dc11c4b75f382a7e",
+      "process": {
+        "backgroundRemoval": {
+          "enabled": false,
+          "seedX": null,
+          "seedY": null,
+          "seeds": [],
+          "tolerance": 32
+        },
+        "brightness": 0,
+        "bwEnabled": true,
+        "contrast": 0,
+        "crop": {
+          "aspect": "source",
+          "offsetX": 0,
+          "offsetY": 0,
+          "zoom": 1
+        },
+        "ditherAlgorithm": "floyd-steinberg",
+        "ditherStrength": 0.65,
+        "flipX": false,
+        "flipY": false,
+        "gamma": 1,
+        "matteMode": "rectangle",
+        "rotation": 0,
+        "scaleH": 327,
+        "scaleW": 337,
+        "threshold": 128
+      },
+      "xicPath": "assets/xic/feedback_qr.xic",
+      "rawPath": null,
+      "rawType": "",
+      "xicType": "application/x-xic"
+    }
+  ],
+  "exportedAt": "2026-12-14T07:19:02.086Z"
+}

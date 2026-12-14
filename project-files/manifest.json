@@ -1,0 +1,93 @@
+{
+  "api": "2.3",
+  "app_icon_l": "app_icon_l",
+  "app_icon_s": "app_icon_s",
+  "app_id": "ru-vocab-7c31a5e0",
+  "author": "Mark",
+  "data_files": [
+    {
+      "format": "json",
+      "max_bytes": 10975,
+      "name": "ctx_index.json"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 53847,
+      "name": "word_forms.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 86143,
+      "name": "words_qinianji.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 115368,
+      "name": "contexts_qinianji.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 80837,
+      "name": "words_banianji.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 83273,
+      "name": "contexts_banianji.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 32073,
+      "name": "words_jiunianji.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 41932,
+      "name": "contexts_jiunianji.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 41163,
+      "name": "words_bixiu1.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 49632,
+      "name": "contexts_bixiu1.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 47073,
+      "name": "words_bixiu2.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 58017,
+      "name": "contexts_bixiu2.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 49112,
+      "name": "words_bixiu3.tsv"
+    },
+    {
+      "format": "tsv",
+      "max_bytes": 62737,
+      "name": "contexts_bixiu3.tsv"
+    }
+  ],
+  "description": "高考俄语单词 · 纯本地离线背诵，不联网、不收集个人信息。1464 词 + 1409 条例句，七年级到必修三共 6 册；点按翻面（可设先看中文），忘了/模糊/认识三档判定 + 难度系数与间隔重复，错词当组回炉、生词本、混词复习、每日目标与连续天数，内置可搜索的单词本。",
+  "display": {
+    "orientation": "portrait"
+  },
+  "display_name": "高考俄语单词",
+  "display_names": {
+    "en": "Gaokao Russian Vocabulary",
+    "zh": "高考俄语单词"
+  },
+  "entry": "index.lua",
+  "preload_assets": [
+    "app_icon_l"
+  ],
+  "version": "1.0.15"
+}
